@@ -8,7 +8,9 @@ CANDIDATES = [
     # scene 5: the three questions everyone asks at 3 A.M., answered in order.
     # voice 5: steady, no corporate fog. twist 5: absolves the reader's Wi-Fi
     # and sends them back to sleep while we wake the servers instead.
-    {"text": "Yes, we're down. Yes, we're on it. No, it's not your Wi-Fi — go back to sleep, we'll wake the servers.",
+    # Revision after running v1: "wake the servers" was cute but vague;
+    # naming the coffee order makes the night crew visible and funnier.
+    {"text": "Yes, we're down. Yes, we're on it. No, it's not your Wi-Fi — go back to sleep, the coffee's already ordered.",
      "scene": 5, "voice": 5, "twist": 5},
     {"text": "We're down, we found why, and the fix is rolling out — make tea; we'll aim to beat the steep.",
      "scene": 4, "voice": 4, "twist": 4},
